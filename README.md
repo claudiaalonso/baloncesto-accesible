@@ -12,19 +12,21 @@ Aquí solo está siempre la última versión.
 
 1. Descarga el zip y descomprímelo donde quieras (por ejemplo, en el escritorio).
 2. Abre la carpeta `BaloncestoAccesible` y ejecuta `BaloncestoAccesible.exe`.
-3. La primera vez, el juego te propone *Aprende a jugar*: una lección práctica de unos minutos con las tres teclas del modo sencillo. Después está siempre en el *Tutorial*, con más lecciones y todos los sonidos.
+3. La primera vez, el juego te propone *Aprende a jugar*: una lección práctica de unos minutos con las cuatro teclas. Después está siempre en el *Tutorial*, con más lecciones y todos los sonidos.
 
 No hace falta instalar nada más. Mejor con auriculares, por el sonido 3D. Las instrucciones completas están en el archivo `LEEME.md`, dentro de la carpeta del juego, y la ayuda de las teclas, en el propio juego (F1 durante un partido y *Controles* en el menú principal).
 
-## Modo sencillo: tres teclas para empezar
+## Cómo se juega: cuatro teclas
 
-Quien empieza juega en el **modo sencillo**: el juego mueve a tu jugador y tú decides qué hacer cuando la voz te avisa.
+El juego mueve a tu jugador y tú decides qué hacer cuando la voz te avisa:
 
-- En ataque: **Espacio** tira, **A** pasa al compañero más libre y **X** entra a canasta.
-- En defensa: **Espacio** roba y **X** tapona.
+- **Espacio**: en ataque, tirar; en defensa, robar.
+- **A**: pasar al compañero más libre.
+- **X**: en ataque, entrar a canasta; en defensa, taponar.
+- **C**: regatear al defensor que te tapa.
 - **M** dice el marcador y **R** repite lo último.
 
-Cuando quieras más control, en *Opciones* puedes cambiar al modo completo, con las flechas y todas las teclas.
+Las ayudas (tirar sin medidor, sacar por ti, salir de la zona, tirar si se acaba la posesión, los avisos...) vienen activadas y se quitan una a una en *Opciones*.
 
 ## Qué tiene
 
