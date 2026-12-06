@@ -39,7 +39,9 @@ Las ayudas (tirar sin medidor, sacar por ti, salir de la zona, tirar si se acaba
 
 ## Actualizar a una versión nueva
 
-Descarga el zip nuevo y descomprímelo en otra carpeta. Para no perder nada, copia a la carpeta nueva estos archivos y carpetas de la antigua (los que tengas): `config.json`, `liga.json`, `progreso.json`, `cantera.json`, `club.json`, `mundial.json`, `logros.json`, `jugadas.json`, `plantillas.json`, `pronunciacion.txt` y las carpetas `carrera`, `guardados` y `mis_sonidos`.
+Desde la 0.61.0, el juego lo hace solo: al abrirlo mira si hay una versión nueva y, si la hay, te pregunta si quieres instalarla. Se descarga, se instala encima y se vuelve a abrir, sin tocar tu configuración, tu liga ni tu carrera. También puedes buscarla en el menú principal, *Buscar actualizaciones*.
+
+Si tienes una versión anterior a la 0.61.0, descarga el zip nuevo y descomprímelo en otra carpeta. Para no perder nada, copia a la carpeta nueva estos archivos y carpetas de la antigua (los que tengas): `config.json`, `liga.json`, `progreso.json`, `cantera.json`, `club.json`, `mundial.json`, `logros.json`, `jugadas.json`, `plantillas.json`, `pronunciacion.txt` y las carpetas `carrera`, `guardados` y `mis_sonidos`.
 
 ## Créditos
 
