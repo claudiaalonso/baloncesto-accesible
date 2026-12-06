@@ -39,9 +39,16 @@ Las ayudas (tirar sin medidor, sacar por ti, salir de la zona, tirar si se acaba
 
 ## Actualizar a una versión nueva
 
-Desde la 0.61.0, el juego lo hace solo: al abrirlo mira si hay una versión nueva y, si la hay, te pregunta si quieres instalarla. Se descarga, se instala encima y se vuelve a abrir, sin tocar tu configuración, tu liga ni tu carrera. También puedes buscarla en el menú principal, *Buscar actualizaciones*.
+Tu partida no se pierde al actualizar: desde la 0.62.0, tu configuración, tu liga, tu carrera, tus logros y tus plantillas se guardan en tu carpeta de usuario de Windows (`%APPDATA%\BaloncestoAccesible`), fuera de la carpeta del juego.
 
-Si tienes una versión anterior a la 0.61.0, descarga el zip nuevo y descomprímelo en otra carpeta. Para no perder nada, copia a la carpeta nueva estos archivos y carpetas de la antigua (los que tengas): `config.json`, `liga.json`, `progreso.json`, `cantera.json`, `club.json`, `mundial.json`, `logros.json`, `jugadas.json`, `plantillas.json`, `pronunciacion.txt` y las carpetas `carrera`, `guardados` y `mis_sonidos`.
+- **Con el actualizador** (desde la 0.61.0): al abrir el juego te avisa si hay una versión nueva y la instala solo. También en el menú principal, *Buscar actualizaciones*.
+- **Con el enlace de descarga**: descomprime el zip nuevo donde quieras. La versión nueva encuentra tu partida.
+
+Si vienes de una versión anterior a la 0.62.0, la primera vez que abras la nueva te ofrecerá traer tu partida de la copia antigua (la busca en el escritorio, las descargas, los documentos y tu carpeta de usuario). Se copia, no se mueve.
+
+## Cambiar los nombres de los jugadores
+
+En el menú principal, *Plantillas*: eliges el equipo y el jugador y cambias su nombre, su apellido, su dorsal o su posición, y también el nombre del equipo. El narrador dice el nombre nuevo al momento, y puedes oír cómo lo dice y corregir su pronunciación. Al cambiar un apellido no se pierden sus estadísticas, lesiones ni lo que ha mejorado entrenando.
 
 ## Créditos
 
