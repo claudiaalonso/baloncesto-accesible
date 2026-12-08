@@ -16,6 +16,16 @@ Aquí solo está siempre la última versión.
 
 No hace falta instalar nada más. Mejor con auriculares, por el sonido 3D. Las instrucciones completas están en el archivo `LEEME.md`, dentro de la carpeta del juego, y la ayuda de las teclas, en el propio juego (F1 durante un partido y *Controles* en el menú principal).
 
+## Si Windows o el antivirus avisan
+
+El juego es seguro, pero no está firmado (el certificado cuesta dinero cada año), y Windows y algunos antivirus desconfían de los programas nuevos sin firma. Es un falso aviso:
+
+- **Para que Windows no avise**: antes de descomprimir, sobre el zip pulsa la tecla Aplicaciones (o Mayúsculas+F10), elige *Propiedades* y, en la pestaña *General*, ve con Tab hasta la casilla *Desbloquear*, márcala con Espacio y pulsa *Aceptar*. Después descomprime.
+- **Si sale «Windows protegió su PC»**: ve con Tab hasta *Más información*, pulsa Intro y luego elige *Ejecutar de todas formas*.
+- **Si el antivirus lo pone en cuarentena**: en *Seguridad de Windows*, *Protección contra virus y amenazas*, *Historial de protección*, elige el aviso del juego y, en *Acciones*, *Restaurar* o *Permitir en el dispositivo*. Con otro antivirus, búscalo en su cuarentena, restáuralo y añade la carpeta del juego como excepción. Si puedes, cuéntanos qué antivirus usas y el nombre del aviso: así le pedimos que lo corrija.
+
+Las actualizaciones que instala el propio juego no deberían volver a dar el aviso de Windows.
+
 ## Cómo se juega: cuatro teclas
 
 El juego mueve a tu jugador y tú decides qué hacer cuando la voz te avisa:
