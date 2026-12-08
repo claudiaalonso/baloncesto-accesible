@@ -30,7 +30,7 @@ Las actualizaciones que instala el propio juego no deberían volver a dar el avi
 
 El juego mueve a tu jugador y tú decides qué hacer cuando la voz te avisa:
 
-- **Espacio**: en ataque, tirar; en defensa, robar.
+- **Espacio**: en ataque, tirar; en defensa, robar. Y cuando el rival se pasa el balón cerca de ti, suena un silbido corto: Espacio enseguida mete la mano en el pase.
 - **A**: pasar al compañero más libre.
 - **X**: en ataque, entrar a canasta; en defensa, taponar.
 - **C**: regatear al defensor que te tapa.
