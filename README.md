@@ -44,7 +44,7 @@ Las ayudas (tirar sin medidor, sacar por ti, salir de la zona, tirar si se acaba
 - Liga ACB con Copa del Rey, playoffs y Euroliga, temporada tras temporada.
 - Mi carrera: un solo jugador, desde la cantera hasta lo más alto.
 - Copa del Mundo FIBA con las selecciones, con su clasificación previa como en la FIBA (en casa y fuera).
-- Partida en línea contra otra persona.
+- Partida en línea contra otra persona, en tu red o por internet sin abrir puertos del router, y con chat de voz.
 - Entrenamiento, concurso de triples, pizarra del entrenador y logros.
 
 ## Actualizar a una versión nueva
