@@ -42,6 +42,7 @@ Las ayudas (tirar sin medidor, sacar por ti, salir de la zona, tirar si se acaba
 
 - Partido contra el ordenador, con tres dificultades y una dificultad automática que se adapta a ti.
 - Liga ACB con Copa del Rey, playoffs y Euroliga, temporada tras temporada.
+- Ligas propias: crea la liga que quieras, de cualquier país; el juego busca sus equipos y pabellones en internet, o los escribes tú.
 - Mi carrera: un solo jugador, desde la cantera hasta lo más alto.
 - Copa del Mundo FIBA con las selecciones, con su clasificación previa como en la FIBA (en casa y fuera).
 - Partida en línea contra otra persona, en tu red o por internet sin abrir puertos del router, y con chat de voz.
